@@ -1,0 +1,59 @@
+# Custom
+config.md
+test/
+
+# =======================
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env / Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+secrets.yaml
+
+# Build / Cache
+*.log
+coverage/
+.nyc_output/
+.cache/
+.parcel-cache/
+*.tmp
+tmp/
+
+# OS
+.DS_Store
+.AppleDouble
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+build/
+.next/
+*.tsbuildinfo
+
+# Java
+*.class
+target/
+.gradle/
+
+# Go
+*.exe
+vendor/

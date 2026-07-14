@@ -1,0 +1,19 @@
+{
+"name": "prompt-triwizard",
+  "description": "LLM prompt engineering for agent pipelines: write, refine, and evaluate in Anthropic, Google, or OpenAI style.",
+  "owner": {
+    "name": "HiMyNameIsDavidKim",
+    "email": "rkfka1401@gmail.com",
+    "url": "https://github.com/HiMyNameIsDavidKim"
+  },
+  "plugins": [
+    {
+      "name": "prompt-triwizard",
+      "source": "./",
+      "description": "LLM prompt engineering for agent pipelines: write, refine, and evaluate in Anthropic, Google, or OpenAI style.",
+      "version": "0.1.0",
+      "author": { "name": "HiMyNameIsDavidKim" },
+      "category": "developer-tools"
+    }
+  ]
+}

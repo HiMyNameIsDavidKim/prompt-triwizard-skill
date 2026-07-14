@@ -1,0 +1,14 @@
+{
+  "name": "prompt-triwizard",
+  "version": "0.1.0",
+  "description": "LLM prompt engineering for agent pipelines: write, refine, and evaluate in Anthropic, Google, or OpenAI style.",
+  "license": "MIT",
+  "keywords": ["prompt-engineering", "llm", "agent", "anthropic", "claude", "google", "gemini", "openai", "gpt"],
+  "author": {
+    "name": "HiMyNameIsDavidKim",
+    "email": "rkfka1401@gmail.com",
+    "url": "https://github.com/HiMyNameIsDavidKim"
+  },
+  "homepage": "https://github.com/HiMyNameIsDavidKim/prompt-triwizard-skill",
+  "repository": "https://github.com/HiMyNameIsDavidKim/prompt-triwizard-skill"
+}
