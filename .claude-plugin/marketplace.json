@@ -1,5 +1,5 @@
 {
-"name": "prompt-triwizard",
+  "name": "prompt-triwizard",
   "description": "LLM prompt engineering for agent pipelines: write, refine, and evaluate in Anthropic, Google, or OpenAI style.",
   "owner": {
     "name": "HiMyNameIsDavidKim",

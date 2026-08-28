@@ -40,7 +40,7 @@ Prompt Triwizard applies validated prompt engineering principles to fix that —
 
 ```bash
 /plugin marketplace add HiMyNameIsDavidKim/prompt-triwizard-skill
-/plugin install prompt-triwizard
+/plugin install prompt-triwizard@prompt-triwizard
 ```
 
 ### Codex, Cursor, Gemini CLI, and other Agent Skills hosts
